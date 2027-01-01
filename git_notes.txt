@@ -25,3 +25,4 @@ git commit -m "message" - Save changes
 git push - Upload code to GitHub
 
 git pull - Download latest changes from GitHubs
+Day 1: I successfully learned Git and GitHub.
